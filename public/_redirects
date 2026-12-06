@@ -1,4 +1,5 @@
-/alt.html / 301
-/alt / 301
-/after-dark.html / 301
-/after-dark / 301
+/assets/press/thumbs/* /press/thumbs/:splat 301
+/assets/press/* /press/:splat 301
+/assets/img/og-site.jpg /media/img/og-site.jpg 301
+/assets/img/favicon.svg /icon.svg 301
+/assets/hero.webp /media/hero.webp 301

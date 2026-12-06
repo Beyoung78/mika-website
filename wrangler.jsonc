@@ -1,5 +1,8 @@
 {
+  // mikamontero.com: the static Next.js export (public/) is served as Worker static assets.
   "name": "patient-sunset-8f4f",
-  "compatibility_date": "2026-11-01",
-  "assets": { "directory": "./public" }
+  "compatibility_date": "2026-11-23",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": { "directory": "./public", "not_found_handling": "404-page" }
 }
