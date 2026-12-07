@@ -3,7 +3,7 @@
 3:I[39756,["$2"],"default"]
 4:I[37457,["$2"],"default"]
 8:"/_next/static/chunks/1h9zsdw1djnih.js"
-9:"/_next/static/chunks/3j_rd2igyeur9.js"
+9:"/_next/static/chunks/3j_booth20261207.js"
 a:I[33499,["$2","$8","$9"],"LangProvider"]
 12:"ViewportBoundary"
 13:I[97367,["$2"],"$12"]
@@ -32,11 +32,11 @@ b:Td63,{"@context":"https://schema.org","@graph":[{"@type":"MusicGroup","@id":"h
 29:I[78381,["$2","$8","$9"],"Booking"]
 2a:I[1721,["$2","$8","$9"],"MiniPlayer"]
 2b:I[97367,["$2"],"OutletBoundary"]
-:HL["/media/hero.webp","image",{"fetchPriority":"high"}]
-c:["$","link",null,{"rel":"preload","as":"image","href":"/media/hero.webp","fetchPriority":"high"}]
+:HL["/media/hero-booth.webp","image",{"fetchPriority":"high"}]
+c:["$","link",null,{"rel":"preload","as":"image","href":"/media/hero-booth.webp","fetchPriority":"high"}]
 d:["$","$L1b",null,{"children":[["$","$L1c",null,{}],["$","$L1d",null,{}],["$","div",null,{"className":"grain","aria-hidden":true}],["$","$L1e",null,{}],["$","main",null,{"children":[["$","$L1f",null,{}],["$","$L20",null,{}],["$","$L21",null,{}],["$","$L22",null,{}],["$","$L23",null,{}],["$","$L24",null,{}],["$","$L25",null,{}],["$","$L26",null,{}],["$","$L27",null,{}],["$","$L28",null,{}],["$","$L29",null,{}]]}],["$","$L2a",null,{}]]}]
 e:["$","script","script-0",{"src":"/_next/static/chunks/1h9zsdw1djnih.js","async":true}]
-f:["$","script","script-1",{"src":"/_next/static/chunks/3j_rd2igyeur9.js","async":true}]
+f:["$","script","script-1",{"src":"/_next/static/chunks/3j_booth20261207.js","async":true}]
 10:["$","$L2b",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
 6:300
 2c:null
