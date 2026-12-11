@@ -1,9 +1,5 @@
-:HL["/_next/static/chunks/1o95823hero7b.css","style"]
-:HL["/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/6e7755c9813efd51-s.p.0pan85mumqyf3.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/00iw7rggbgzwa.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"pretty-little-problem","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"lyrics","h":131168,"c":"$Q2"}]]
-0:{"b":"_B9G_it1v1SzBal5t_yhi","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"UQ47PIALbt80b6okJnHPL","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

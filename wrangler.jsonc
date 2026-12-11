@@ -1,8 +1,17 @@
 {
-  // mikamontero.com: the static Next.js export (public/) is served as Worker static assets.
+  // mikamontero.com: the built site (public/) is uploaded to this Worker as static files.
+  // Every push to main deploys automatically (Cloudflare Workers Builds: npx wrangler deploy).
   "name": "patient-sunset-8f4f",
   "compatibility_date": "2026-11-23",
   "workers_dev": false,
   "preview_urls": false,
-  "assets": { "directory": "./public", "not_found_handling": "404-page" }
+  // worker.js only answers requests for sound and video: it sends them in the
+  // pieces that iPhones ask for. Everything else is served as a plain file.
+  "main": "worker.js",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/media/*", "!/media/img/*", "!/media/rail/*", "!/media/premiere/*"]
+  }
 }
